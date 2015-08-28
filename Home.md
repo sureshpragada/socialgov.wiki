@@ -2,7 +2,7 @@
 
 socialGov is a Web and mobile apps for social governance. This application is hybrid mobile application built using Apache Cordova and Ionic framework. Please use below instruction to get started to contribute to the application.
 
-Getting started# 
+#Getting started
 
 Install node.js & npm downloading appropriate packages
 https://nodejs.org/download/
@@ -26,7 +26,7 @@ $ionic serve
 
 Access the application @ http://localhost:8100/#/tab/dash
 
-Resources# 
+#Resources
 
 * https://github.com/sureshpragada/socialgov [ Main repo]
 * https://nodejs.org/download/ [Node JS]
@@ -34,9 +34,9 @@ Resources#
 * https://desktop.github.com [Github desktop, client for github]
 * https://www.parse.com/docs/js/guide#getting-started [Parse JS SDK]
 
-Useful commands# 
+#Useful commands
 
-GIT## 
+##GIT
 
 Go to your socialgov directory and run these commands
 git status
@@ -45,7 +45,7 @@ git add <filename>
 git commit -m "Description of your change"
 git push origin master
 
-IONIC## 
+##IONIC
 
 ionic start todo blank
 ionic platform add android
@@ -60,7 +60,7 @@ ionic resources --icon
 ionic resources --splash
 ionic resourcesf
 
-FAQ # 
+#FAQ
 
 How to submit the changes?
 Create a pull request from your fork to socialgov repo
