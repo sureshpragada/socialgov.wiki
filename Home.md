@@ -1,4 +1,4 @@
-Overview# 
+#Overview
 
 socialGov is a Web and mobile apps for social governance. This application is hybrid mobile application built using Apache Cordova and Ionic framework. Please use below instruction to get started to contribute to the application.
 
