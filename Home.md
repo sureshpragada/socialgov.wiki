@@ -38,31 +38,29 @@ Access the application @ http://localhost:8100/#/tab/dash
 
 ##GIT
 
-Go to your socialgov directory and run these commands
-git status
-git diff <filename>
-git add <filename>
-git commit -m "Description of your change"
-git push origin master
+* git status
+* git diff <filename>
+* git add <filename>
+* git commit -m "Description of your change"
+* git push origin master
 
 ##IONIC
 
-ionic start todo blank
-ionic platform add android
-ionic build android
-ionic emulate android
-ionic emulate android --livereload 
-ionic serve
-ionic serve --lab
-cordova prepare android
-ionic run android
-ionic resources --icon
-ionic resources --splash
-ionic resourcesf
+* ionic start todo blank
+* ionic platform add android
+* ionic build android
+* ionic emulate android
+* ionic emulate android --livereload 
+* ionic serve
+* ionic serve --lab
+* cordova prepare android
+* ionic run android
+* ionic resources --icon
+* ionic resources --splash
+* ionic resourcesf
 
 #FAQ
 
 How to submit the changes?
+
 Create a pull request from your fork to socialgov repo
-
-
